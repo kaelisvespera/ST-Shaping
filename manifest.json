@@ -1,0 +1,16 @@
+{
+  "display_name": "塑形",
+  "author": "kaelisvespera",
+  "version": "0.1.0",
+  "loading_order": 35,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "description": "按聊天校准角色卡，读取勾选的千千结记忆，或新增世界书人设。",
+  "update_notice": "CHANGELOG.md",
+  "hooks": {
+    "chatSurface": "registerChatSurface"
+  },
+  "generate_interceptor": "stShapingCheckGeneration"
+}

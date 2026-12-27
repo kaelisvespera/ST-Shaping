@@ -1,0 +1,13 @@
+/* Native host entry points only. */
+#st-shaping-status{box-sizing:border-box;display:flex;gap:8px;align-items:center;margin:6px 0;padding:6px 9px;border-left:3px solid currentColor;background:color-mix(in srgb,currentColor 6%,transparent);color:inherit;font:inherit;line-height:1.45;min-height:44px;width:100%;overflow-wrap:anywhere}
+#st-shaping-status[data-live]{border-left-color:#11947d}
+#st-shaping-status[data-error]{border-left-color:#de8255}
+#st-shaping-status span{min-width:0;flex:1}
+#st-shaping-status small{display:block;font-size:.83em;opacity:.93}
+#st-shaping-status button{flex:none;min-height:38px;font:inherit;font-size:.9em;margin:0}
+#st-shaping-open{width:100%;margin:6px auto}
+.mes .st-shaping-floor{cursor:pointer}
+#st-shaping-panel{position:fixed;inset:0;width:100%;height:100%;z-index:1000000;display:block;overscroll-behavior:contain}
+#st-shaping-status[hidden],.st-shaping-floor[hidden]{display:none!important}
+#st-shaping-unlock{width:min(390px,94vw);max-height:92dvh;border:0;border-radius:18px;box-shadow:0 20px 70px #0004;margin:auto;padding:0}
+#st-shaping-unlock::backdrop{background:#061c2190}
